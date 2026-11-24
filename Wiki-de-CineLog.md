@@ -10,26 +10,27 @@ La aplicación está desarrollada en **PHP**, siguiendo el patrón de arquitectu
 
 1. **Roles de Usuario**
 2. **Casos de Uso**
+3. **Modelo E-R**
 
 ---
 
-# Roles de Usuario
+# 1. Roles de Usuario
 
 El acceso a las funcionalidades se gestiona mediante `src/Seguridad/Seguridad.php`, dividiendo a los usuarios en tres perfiles:
 
 | Rol | Descripción | Nivel de Acceso |
 | :--- | :--- | :--- |
-| **1. Invitado (Visitante)** | Usuario sin cuenta o sin sesión iniciada. | Exploración pública: ver películas populares, fichas técnicas, notas medias y reseñas de la comunidad. |
-| **2. Cinéfilo (Usuario registrado)** | Usuario autenticado con perfil propio (`genericUser.png` o avatar personalizado). | Escribir, editar y borrar sus propias reseñas, puntuar (de 1 a 5 estrellas), gestionar su *Watchlist* (pendientes) y dar *Like* a reseñas. |
-| **3. Administrador / Moderador** | Encargado de mantener el catálogo y la comunidad limpia. | Control total: añadir, editar y eliminar películas del catálogo global, moderar y borrar reseñas ofensivas y gestionar usuarios. |
+| **1.1. Invitado (Visitante)** | Usuario sin cuenta o sin sesión iniciada. | Exploración pública: ver películas populares, fichas técnicas, notas medias y reseñas de la comunidad. |
+| **1.2. Cinéfilo (Usuario registrado)** | Usuario autenticado con perfil propio (`genericUser.png` o avatar personalizado). | Escribir, editar y borrar sus propias reseñas, puntuar (de 1 a 5 estrellas), gestionar su *Watchlist* (pendientes) y dar *Like* a reseñas. |
+| **1.3. Administrador / Moderador** | Encargado de mantener el catálogo y la comunidad limpia. | Control total: añadir, editar y eliminar películas del catálogo global, moderar y borrar reseñas ofensivas y gestionar usuarios. |
 
 ---
 
-# Casos de Uso
+# 2. Casos de Uso
 
 A continuación se detallan los casos de uso organizados por actor:
 
-## 1. Actor: Invitado (Público)
+## 2.1. Actor: Invitado (Público)
 
 * **CU-01: Explorar catálogo y actividad reciente**
   * **Descripción:** El usuario accede a la portada y visualiza las películas mejor valoradas, los estrenos añadidos recientemente y las últimas reseñas publicadas por la comunidad.
@@ -44,7 +45,7 @@ A continuación se detallan los casos de uso organizados por actor:
 * **CU-04: Registrarse e iniciar sesión**
   * **Descripción:** Creación de una cuenta nueva (validación de email/username y encriptación de contraseña con `Seguridad.php`) e inicio de sesión mediante variables de sesión PHP.
 
-## 2. Actor: Cinéfilo (Usuario registrado)
+## 2.2. Actor: Cinéfilo (Usuario registrado)
 
 * **CU-05: Registrar película vista (Log) y escribir reseña**
   * **Descripción:** El usuario marca una película como vista, le asigna una puntuación de **1 a 5 estrellas** (o medias estrellas), indica la fecha en la que la vio y escribe una crítica/reseña opcional (con opción de marcar *"Contiene spoilers"*).
@@ -61,7 +62,7 @@ A continuación se detallan los casos de uso organizados por actor:
 * **CU-09: Personalizar perfil de usuario**
   * **Descripción:** Editar biografía, cambiar contraseña y subir una foto de perfil propia (sustituyendo a `genericUser.png`).
 
-## 3. Actor: Administrador / Moderador
+## 2.3. Actor: Administrador / Moderador
 
 * **CU-10: Gestión del catálogo de películas (CRUD)**
   * **Alta:** Añadir nuevas películas al sistema subiendo su póster a `media/img/` e introduciendo título, director, año, género y sinopsis.
@@ -73,5 +74,5 @@ A continuación se detallan los casos de uso organizados por actor:
 * **CU-12: Gestión de usuarios**
   * **Descripción:** Visualizar el listado de usuarios registrados, otorgar permisos de administrador o suspender cuentas problemáticas.
 
-# Modelo E-R
+# 3. Modelo E-R
 <img width="1453" height="555" alt="E-R Cinelog" src="https://github.com/user-attachments/assets/fb59ae35-17c2-4bb3-b136-7f53e0853823" />
