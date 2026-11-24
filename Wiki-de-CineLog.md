@@ -75,4 +75,5 @@ A continuación se detallan los casos de uso organizados por actor:
   * **Descripción:** Visualizar el listado de usuarios registrados, otorgar permisos de administrador o suspender cuentas problemáticas.
 
 # 3. Modelo E-R
-<img width="1453" height="555" alt="E-R Cinelog" src="https://github.com/user-attachments/assets/fb59ae35-17c2-4bb3-b136-7f53e0853823" />
+<img width="1595" height="671" alt="imagen" src="https://github.com/user-attachments/assets/96333c70-e528-4f7b-8e16-b157b2602ec3" />
+
