@@ -73,5 +73,5 @@ A continuación se detallan los casos de uso organizados por actor:
 * **CU-12: Gestión de usuarios**
   * **Descripción:** Visualizar el listado de usuarios registrados, otorgar permisos de administrador o suspender cuentas problemáticas.
 
-## 4. Modelo E-R
+# Modelo E-R
 <img width="1453" height="555" alt="E-R Cinelog" src="https://github.com/user-attachments/assets/fb59ae35-17c2-4bb3-b136-7f53e0853823" />
