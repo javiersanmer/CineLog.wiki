@@ -20,8 +20,8 @@ El acceso a las funcionalidades se gestiona mediante `src/Seguridad/Seguridad.ph
 
 | Rol | Descripción | Nivel de Acceso |
 | :--- | :--- | :--- |
-| **1.1. Invitado (Visitante)** | Usuario sin cuenta o sin sesión iniciada. | Exploración pública: ver películas populares, fichas técnicas, notas medias y reseñas de la comunidad. |
-| **1.2. Cinéfilo (Usuario registrado)** | Usuario autenticado con perfil propio (`genericUser.png` o avatar personalizado). | Escribir, editar y borrar sus propias reseñas, puntuar (de 1 a 5 estrellas), gestionar su *Watchlist* (pendientes) y dar *Like* a reseñas. |
+| **1.1. Invitado (Visitante)** | Usuario sin cuenta o sin sesión iniciada. | Exploración pública: ver películas populares, fichas técnicas y reseñas de la comunidad. |
+| **1.2. Cinéfilo (Usuario registrado)** | Usuario autenticado con perfil propio (`genericUser.png` o avatar personalizado). | Escribir, editar y borrar sus propias reseñas, puntuar (de 1 a 5 estrellas) y gestionar su *Watchlist* (pendientes). |
 | **1.3. Administrador / Moderador** | Encargado de mantener el catálogo y la comunidad limpia. | Control total: añadir, editar y eliminar películas del catálogo global, moderar y borrar reseñas ofensivas y gestionar usuarios. |
 
 ---
@@ -56,22 +56,19 @@ A continuación se detallan los casos de uso organizados por actor:
 * **CU-07: Gestionar Watchlist (Películas pendientes)**
   * **Descripción:** El usuario puede añadir o quitar películas de su lista personal de *"Quiero ver"* con un solo clic desde la ficha o la tarjeta de la película.
 
-* **CU-08: Dar "Me gusta" (Like) a reseñas de otros usuarios**
-  * **Descripción:** Interacción social básica que permite apoyar reseñas interesantes de otros miembros y sumar un contador de likes en cada crítica.
-
-* **CU-09: Personalizar perfil de usuario**
+* **CU-08: Personalizar perfil de usuario**
   * **Descripción:** Editar biografía, cambiar contraseña y subir una foto de perfil propia (sustituyendo a `genericUser.png`).
 
 ## 2.3. Actor: Administrador / Moderador
 
-* **CU-10: Gestión del catálogo de películas (CRUD)**
+* **CU-09: Gestión del catálogo de películas (CRUD)**
   * **Alta:** Añadir nuevas películas al sistema subiendo su póster a `media/img/` e introduciendo título, director, año, género y sinopsis.
   * **Edición y baja:** Corregir metadatos de películas existentes o eliminar entradas duplicadas/erróneas.
 
-* **CU-11: Moderación de reseñas**
+* **CU-10: Moderación de reseñas**
   * **Descripción:** El administrador puede eliminar cualquier reseña publicada por los usuarios si incumple las normas de la comunidad (spam, insultos o spoilers sin avisar).
 
-* **CU-12: Gestión de usuarios**
+* **CU-11: Gestión de usuarios**
   * **Descripción:** Visualizar el listado de usuarios registrados, otorgar permisos de administrador o suspender cuentas problemáticas.
 
 # 3. Modelo E-R
