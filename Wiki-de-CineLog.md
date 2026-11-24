@@ -4,7 +4,7 @@
 
 Este proyecto consiste en el desarrollo de una aplicación web social para amantes del cine. Permite a los usuarios llevar un diario de las películas que ven, puntuarlas, escribir reseñas, marcar favoritas y descubrir qué están viendo otros usuarios.
 
-La aplicación está desarrollada en **PHP**, siguiendo el patrón de arquitectura **Modelo-Vista-Controlador (MVC)**, tomando como base la estructura de la plantilla del curso (`plantillaAW-main`).
+La aplicación está desarrollada en **PHP**, siguiendo el patrón de arquitectura **Modelo-Vista-Controlador (MVC)**, tomando como base la estructura de la plantilla del curso (`plantillaAW-main`). Adicionalmente, utilizaremos la librería intervention/image para firmar un formato específico para las imágenes de la aplicación web.
 
 ### Índice de contenidos
 
